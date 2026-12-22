@@ -1,4 +1,4 @@
-# RAG-Lite: Production-Ready Retrieval System
+# RAG-Lite: Retrieval System with Evaluation
 
 [![CI](https://github.com/OctaviusLeo/rag-lite-tfidf-eval/actions/workflows/ci.yml/badge.svg)](https://github.com/OctaviusLeo/rag-lite-tfidf-eval/actions)
 [![codecov](https://codecov.io/gh/OctaviusLeo/rag-lite-tfidf-eval/branch/main/graph/badge.svg)](https://codecov.io/gh/OctaviusLeo/rag-lite-tfidf-eval)
@@ -6,7 +6,7 @@
 [![Code style: black](https://img.shields.io/badge/code%20style-black-000000.svg)](https://github.com/psf/black)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
-A production-grade retrieval system featuring multiple retrieval methods (TF-IDF, BM25, dense embeddings), cross-encoder reranking, chunking with stable citations, and comprehensive evaluation and benchmarking tools.
+A retrieval library with multiple retrieval methods (TF-IDF, BM25, dense embeddings), cross-encoder reranking, chunking with stable citations, and comprehensive evaluation and benchmarking tools.
 
 Optimized for demonstrating real engineering trade-offs (quality vs. latency vs. memory) with reproducible metrics.
 
@@ -27,7 +27,7 @@ Optimized for demonstrating real engineering trade-offs (quality vs. latency vs.
 ### Grounded Retrieval with Citations
 ![Grounded Retrieval](assets/3.png)
 
-*Production citation tracking with [passage_N] identifiers for source attribution*
+*Citation tracking with [passage_N] identifiers for source attribution*
 
 ### JSON API Output
 ![JSON Output](assets/4.png)
@@ -39,7 +39,7 @@ Optimized for demonstrating real engineering trade-offs (quality vs. latency vs.
 
 *Real-time performance metrics: <1ms latency, 2000+ QPS*
 
-### Production Summary
+### Summary
 ![Demo Summary](assets/6.png)
 
 *Complete feature verification: CLI + API + Docker + 27/27 tests passing*
@@ -47,7 +47,7 @@ Optimized for demonstrating real engineering trade-offs (quality vs. latency vs.
 ### Verification Status
 ![Verification Complete](assets/7.png)
 
-*production-ready deployment*
+*verification run*
 
 ---
 
@@ -98,7 +98,7 @@ Optimized for demonstrating real engineering trade-offs (quality vs. latency vs.
 - Per-query detailed reports with error analysis
 - Comprehensive benchmark comparison
 
-### Production-Ready Infrastructure
+### Infrastructure
 - Unified CLI with subcommands (build, query, eval, benchmark)
 - FastAPI REST API with OpenAPI documentation
 - YAML/TOML configuration support
@@ -547,7 +547,7 @@ rag-lite/
 4. **Caching Layer**: Reduces redundant computations for embeddings and queries
 5. **API + CLI**: Both programmatic (Python/REST) and command-line interfaces
 6. **Docker Ready**: One-command deployment with docker-compose
-7. **Production Quality**: Configuration management, error handling, logging, testing
+7. **Code quality**: Configuration management, error handling, logging, testing
 
 ---
 
@@ -752,7 +752,7 @@ If you use this project in your research or application, please cite:
 
 ```bibtex
 @software{rag_lite_2026,
-  title = {RAG-Lite: Production-Ready Retrieval System},
+  title = {RAG-Lite: Retrieval System with Evaluation},
   author = {Your Name},
   year = {2026},
   url = {https://github.com/OctaviusLeo/rag-lite-tfidf-eval}
